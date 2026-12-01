@@ -1,4 +1,6 @@
 ﻿using FoodOrdering.Domain;
+using FoodOrdering.Domain.Entities;
+using FoodOrdering.Domain.Enums;
 using Xunit;
 
 public class OrderTests
